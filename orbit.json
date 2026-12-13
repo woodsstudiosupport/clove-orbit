@@ -1,24 +1,136 @@
 {
-"intro":"Arrange your HUD, switch server profiles and bring friends into your game. Clove Orbit is a custom client for Minecraft Java, built on Fabric.",
-"features":[
-["01","Make the HUD yours","Drag FPS, ping, coordinates, keystrokes and other widgets into place. Right-click a dimmed widget to turn it on."],
-["02","Pick a look","Choose a colour theme, reticle, badge and cape. Save different combinations for each server."],
-["03","Play together","Pin servers, share a public join link through Discord and send friend requests on Orbit-enabled servers."]],
-"docs":[
-["Install with Prism Launcher","Create or open a Minecraft Java 26.1.1 instance in Prism with Java 25 and Fabric Loader 0.18.6 or later. Run it once, then close the game. In Edit → Mods, install Fabric API 0.145.4+26.1.1. Remove older Orbit versions, add the Orbit JAR and launch the instance."],
-["Use the Windows launcher","Install Prism and sign in there. Prepare the Fabric instance as described above. Orbit for Windows requires 64-bit Java 17 or later to open and Java 25 for the game. Select prismlauncher.exe, then the instance folder containing mmc-pack.json. Click Install Orbit & play. When you confirm an upgrade, the launcher moves the previous Orbit JAR into orbit-backups inside the game folder. The Windows preview is unsigned."],
-["Edit widgets and colours","Press Right Shift during play to open modules. Open Edit HUD, drag a widget to move it and right-click to toggle visibility. Done saves your layout. Settings → Style & mods has themes, capes, badges and reticles."],
-["Share a Discord invite","On Windows, start Discord Desktop and connect to a public Java server. In Settings → Connected → Discord, turn on Join link and confirm the hostname. This makes the address visible to people who see the link. LAN, Realms and numeric addresses are excluded. Presence and activity sharing default to on. You can switch them off. Orbit controls the app identity, text format and button destinations."],
-["Accept a server invitation","Open Join Server on a friend's Discord activity. Check the address, copy it and choose Multiplayer → Join invite in Orbit. Confirm the server before joining. Other Java clients can paste the address into Direct Connection. Server permissions and allowlists still apply."],
-["Set up friends and shared capes","Install Orbit and Fabric API on the Fabric server as well as each participating client. Open Connected → Friends & capes to enable invitations or cape sharing. Friend requests work between online players on that server. Badges indicate client support, not verified identities."],
-["Save a server profile","While connected, open Settings → Connected → Save server profile. Use Load server profile to restore the saved modules, theme, cape, badge and reticle for that address."],
-["Update or roll back","Go to Connected → Update checker or choose Check updates in the Windows launcher. Downloads are checked against the GitHub SHA-256 values and saved to Downloads / Clove Orbit. Close Minecraft before installing the newer build. To roll back, remove the newer JAR and put the backup back in mods."],
-["Troubleshoot a launch","Keep one Orbit JAR in mods. Confirm that Java 25, Minecraft 26.1.1, Fabric Loader and Fabric API match the installation guide. If another overlay collides with Orbit, try Extras and test with a fresh instance. Include the version, mod list and a redacted log when reporting a problem."] ],
-"changes":[
-["0.5.0","Windows preview","Orbit for Windows installs the bundled client into Prism. New in-game controls include red and green actions, inventory branding, right-click HUD toggles and public Discord invite links. Both packages check GitHub for releases."],
-["0.4.1","Discord activity","Added server display names, version details and website buttons to Discord presence."],
-["0.4.0","Connected","Added screenshot browsing, music controls, performance presets, server profiles and optional server features."],
-["0.3.0","Personalisation","Introduced Right Shift modules, themes, cosmetic capes and the searchable multiplayer list."],
-["0.2.0","HUD editor","Added draggable widgets, keystrokes, CPS and ping."],
-["0.1.0","First preview","Introduced the title screen, pause controls, FPS display and Prism companion."]]
+  "intro": "Clover Orbit 0.8 brings a searchable dashboard, custom HUDs and named waypoints to Minecraft Java. Choose the Fabric JAR for 0.8. The Windows launcher is an older 0.5 preview.",
+  "features": [
+    [
+      "01",
+      "Find any module",
+      "Press Right Shift to search the dashboard, move HUD panels and pick a custom accent colour."
+    ],
+    [
+      "02",
+      "Keep your bearings",
+      "Follow a compass marker, save coloured waypoints and convert coordinates between the Nether and Overworld."
+    ],
+    [
+      "03",
+      "Switch setups",
+      "Save a layout for each server, track gear durability and choose a cape or crosshair."
+    ]
+  ],
+  "docs": [
+    [
+      "Install with Prism Launcher",
+      "Create or open a Minecraft Java 26.1.1 instance in Prism with Java 25 and Fabric Loader 0.18.6 or later. Run it once, then close the game. In Edit → Mods, install Fabric API 0.145.4+26.1.1. Remove older Orbit versions, add the Orbit JAR and launch the instance."
+    ],
+    [
+      "Windows launcher compatibility",
+      "The published Windows 0.5.0 preview uses Prism and includes an older client. For 0.8, install the Fabric JAR manually and start the instance directly in Prism. Older Orbit launchers can restore an earlier JAR during repair."
+    ],
+    [
+      "Customise your HUD",
+      "Press Right Shift in a world. Search All for HUD editor, drag a widget to move it and right-click to toggle it. In Style, enter a six-digit hex accent or choose a theme, backdrop, reticle and cape."
+    ],
+    [
+      "Track a waypoint",
+      "Open Right Shift → Travel → Waypoint library. Enter a name, X Y Z and six hex digits. Save & track selects the marker. Copy for chat lets you review coordinates before sharing. Conversion changes the fields only."
+    ],
+    [
+      "Use zoom and freelook",
+      "Hold C to zoom. Enable Freelook in HUD and hold left Alt in a private single-player world. Freelook is unavailable in multiplayer and LAN worlds."
+    ],
+    [
+      "Check performance",
+      "Under System, apply a hardware-based preset, limit background FPS or copy diagnostics. The mod list reports detected versions. Test mod combinations in a separate instance."
+    ],
+    [
+      "Share a Discord invite",
+      "On Windows, start Discord Desktop and connect to a public Java server. In Settings → Connected → Discord, turn on Join link and confirm the hostname. This makes the address visible to people who see the link. LAN, Realms and numeric addresses are excluded. Presence and activity sharing default to on. You can switch them off. Orbit controls the app identity, text format and button destinations."
+    ],
+    [
+      "Accept a server invitation",
+      "Open Join Server on a friend's Discord activity. Check the address, copy it and choose Multiplayer → Join invite in Orbit. Confirm the server before joining. Other Java clients can paste the address into Direct Connection. Server permissions and allowlists still apply."
+    ],
+    [
+      "Set up friends and shared capes",
+      "Install Orbit and Fabric API on the Fabric server as well as each participating client. Open Connected → Friends & capes to enable invitations or cape sharing. Friend requests work between online players on that server. Badges indicate client support, not verified identities."
+    ],
+    [
+      "Save a server profile",
+      "While connected, open Settings → Connected → Save server profile. Use Load server profile to restore the saved modules, theme, cape, badge and reticle for that address."
+    ],
+    [
+      "Update or roll back",
+      "Close Minecraft, move your existing Orbit JAR outside the mods folder and add the downloaded version. Keep one Orbit JAR installed. Back up config/clove-orbit.properties before switching versions."
+    ],
+    [
+      "Troubleshoot a launch",
+      "Keep one Orbit JAR in mods. Confirm that Java 25, Minecraft 26.1.1, Fabric Loader and Fabric API match the installation guide. If another overlay collides with Orbit, try Extras and test with a fresh instance. Include the version, mod list and a redacted log when reporting a problem."
+    ]
+  ],
+  "changes": [
+    [
+      "0.8.0",
+      "Personalise · Preview",
+      "Search modules with Right Shift. Save named waypoints, convert coordinates, customise the compass and choose Solar or Glacier capes. Added durability warnings, single-player freelook, diagnostics and a background FPS cap."
+    ],
+    [
+      "0.7.0",
+      "Horizon",
+      "Added the scrolling compass, armour icons, zoom, graphs and music controls."
+    ],
+    [
+      "0.6.0",
+      "Explorer",
+      "Added waypoints, a last-death marker, travel statistics and HUD presets."
+    ],
+    [
+      "0.5.1",
+      "Clover Orbit",
+      "Updated the client branding and launcher integration."
+    ],
+    [
+      "0.5.0",
+      "Windows preview",
+      "Orbit for Windows installs the bundled client into Prism. New in-game controls include red and green actions, inventory branding, right-click HUD toggles and public Discord invite links. Both packages check GitHub for releases."
+    ],
+    [
+      "0.4.1",
+      "Discord activity",
+      "Added server display names, version details and website buttons to Discord presence."
+    ],
+    [
+      "0.4.0",
+      "Connected",
+      "Added screenshot browsing, music controls, performance presets, server profiles and optional server features."
+    ],
+    [
+      "0.3.0",
+      "Personalisation",
+      "Introduced Right Shift modules, themes, cosmetic capes and the searchable multiplayer list."
+    ],
+    [
+      "0.2.0",
+      "HUD editor",
+      "Added draggable widgets, keystrokes, CPS and ping."
+    ],
+    [
+      "0.1.0",
+      "First preview",
+      "Introduced the title screen, pause controls, FPS display and Prism companion."
+    ]
+  ],
+  "release": {
+    "version": "0.8.0",
+    "build": "800",
+    "mc": "26.1.1",
+    "jar": "ac1db8cce80bf04334439a7dd0b30f3019a81580a5912ea775ab7288be50e310",
+    "exe": "0581ae42dd3abddfcff0043c3b079757309a6dcb4aed5a2f95981e47608de6ce",
+    "launcherVersion": "0.5.0",
+    "launcherBuild": "500",
+    "channel": "preview",
+    "date": "2026-12-13",
+    "name": "Personalise",
+    "jarPath": "downloads/Clover-Orbit-0.8.0.jar",
+    "launcherPath": "downloads/Clove-Orbit-0.5.0.exe"
+  }
 }
