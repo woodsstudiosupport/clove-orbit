@@ -1,0 +1,24 @@
+{
+"intro":"Arrange your HUD, switch server profiles and bring friends into your game. Clove Orbit is a custom client for Minecraft Java, built on Fabric.",
+"features":[
+["01","Make the HUD yours","Drag FPS, ping, coordinates, keystrokes and other widgets into place. Right-click a dimmed widget to turn it on."],
+["02","Pick a look","Choose a colour theme, reticle, badge and cape. Save different combinations for each server."],
+["03","Play together","Pin servers, share a public join link through Discord and send friend requests on Orbit-enabled servers."]],
+"docs":[
+["Install with Prism Launcher","Create or open a Minecraft Java 26.1.1 instance in Prism with Java 25 and Fabric Loader 0.18.6 or later. Run it once, then close the game. In Edit → Mods, install Fabric API 0.145.4+26.1.1. Remove older Orbit versions, add the Orbit JAR and launch the instance."],
+["Use the Windows launcher","Install Prism and sign in there. Prepare the Fabric instance as described above. Orbit for Windows requires 64-bit Java 17 or later to open and Java 25 for the game. Select prismlauncher.exe, then the instance folder containing mmc-pack.json. Click Install Orbit & play. When you confirm an upgrade, the launcher moves the previous Orbit JAR into orbit-backups inside the game folder. The Windows preview is unsigned."],
+["Edit widgets and colours","Press Right Shift during play to open modules. Open Edit HUD, drag a widget to move it and right-click to toggle visibility. Done saves your layout. Settings → Style & mods has themes, capes, badges and reticles."],
+["Share a Discord invite","On Windows, start Discord Desktop and connect to a public Java server. In Settings → Connected → Discord, turn on Join link and confirm the hostname. This makes the address visible to people who see the link. LAN, Realms and numeric addresses are excluded. Presence and activity sharing default to on. You can switch them off. Orbit controls the app identity, text format and button destinations."],
+["Accept a server invitation","Open Join Server on a friend's Discord activity. Check the address, copy it and choose Multiplayer → Join invite in Orbit. Confirm the server before joining. Other Java clients can paste the address into Direct Connection. Server permissions and allowlists still apply."],
+["Set up friends and shared capes","Install Orbit and Fabric API on the Fabric server as well as each participating client. Open Connected → Friends & capes to enable invitations or cape sharing. Friend requests work between online players on that server. Badges indicate client support, not verified identities."],
+["Save a server profile","While connected, open Settings → Connected → Save server profile. Use Load server profile to restore the saved modules, theme, cape, badge and reticle for that address."],
+["Update or roll back","Go to Connected → Update checker or choose Check updates in the Windows launcher. Downloads are checked against the GitHub SHA-256 values and saved to Downloads / Clove Orbit. Close Minecraft before installing the newer build. To roll back, remove the newer JAR and put the backup back in mods."],
+["Troubleshoot a launch","Keep one Orbit JAR in mods. Confirm that Java 25, Minecraft 26.1.1, Fabric Loader and Fabric API match the installation guide. If another overlay collides with Orbit, try Extras and test with a fresh instance. Include the version, mod list and a redacted log when reporting a problem."] ],
+"changes":[
+["0.5.0","Windows preview","Orbit for Windows installs the bundled client into Prism. New in-game controls include red and green actions, inventory branding, right-click HUD toggles and public Discord invite links. Both packages check GitHub for releases."],
+["0.4.1","Discord activity","Added server display names, version details and website buttons to Discord presence."],
+["0.4.0","Connected","Added screenshot browsing, music controls, performance presets, server profiles and optional server features."],
+["0.3.0","Personalisation","Introduced Right Shift modules, themes, cosmetic capes and the searchable multiplayer list."],
+["0.2.0","HUD editor","Added draggable widgets, keystrokes, CPS and ping."],
+["0.1.0","First preview","Introduced the title screen, pause controls, FPS display and Prism companion."]]
+}
